@@ -2,13 +2,7 @@
 
 ### _The Ultimate Learning Archive & Proof of Work_
 
-This repository is the central "Source of Truth" for my journey through the ChaiCode Web Development Cohort, 2026. Led by [Hitesh Choudhary](https://chaicode.com) and [Piyush Garg](https://piyushgarg.dev), this archive documents every line of code, every bug fixed, and every concept mastered.
-
----
-
-## 🔗 Connect with Me
-
-https://inapp.app/sameer
+This repository is the central "Source of Truth" for my journey through the [ChaiCode](https://chaicode.com) Web Development Cohort, 2026. Led by [Hitesh Choudhary](https://hiteshchoudhary.com) and [Piyush Garg](https://piyushgarg.dev), this archive documents every line of code, every bug fixed, and every concept mastered.
 
 ---
 
