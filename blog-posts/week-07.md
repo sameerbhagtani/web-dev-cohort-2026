@@ -3,7 +3,7 @@
 ## 0. Promise Utility & Concurrency Methods
 
 ![Cover Image](./assets/23.png)
-👉 **[Read on Hashnode](https://blog.sameerbhagtani.dev/promise-utility-and-concurrency-methods)**
+👉 **[Read Now](https://blog.sameerbhagtani.dev/promise-utility-and-concurrency-methods)**
 
 ---
 
